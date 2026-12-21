@@ -1,0 +1,1910 @@
+[
+  {
+    "id": "progress-reports",
+    "name": "Progress Reports",
+    "summary": "See task completion, trends and forecasts without changing your board.",
+    "repo": "https://github.com/eimkasp/paperclip-plugin-progress-reports",
+    "npm": null,
+    "version": "1.3.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "analytics",
+      "dashboards"
+    ],
+    "review": "tested",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/progress-reports"
+  },
+  {
+    "id": "ai-usage",
+    "name": "AI CLI Usage",
+    "summary": "Check weekly Codex CLI and Claude Code usage in Paperclip.",
+    "repo": "https://github.com/eimkasp/paperclip-plugin-ai-usage",
+    "npm": null,
+    "version": "0.2.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost",
+      "analytics"
+    ],
+    "review": "tested",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/ai-usage"
+  },
+  {
+    "id": "web-analytics",
+    "name": "Web Analytics",
+    "summary": "Plausible and Google Analytics traffic in your dashboard, with independent connections for every company.",
+    "repo": "https://github.com/eimkasp/paperclip-plugin-web-analytics",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "analytics"
+    ],
+    "review": "tested",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/web-analytics"
+  },
+  {
+    "id": "company-wizard",
+    "name": "Company Wizard",
+    "summary": "Build companies from modular templates, roles, workflows and tasks.",
+    "repo": "https://github.com/Yesterday-AI/paperclip-plugin-company-wizard",
+    "npm": "@yesterday-ai/paperclip-plugin-company-wizard",
+    "version": null,
+    "license": null,
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/company-wizard"
+  },
+  {
+    "id": "github-issues-sync",
+    "name": "GitHub Issues Sync",
+    "summary": "Link selected GitHub issues to Paperclip. Sync status and, optionally, comments.",
+    "repo": "https://github.com/mvanhorn/paperclip-plugin-github-issues",
+    "npm": null,
+    "version": null,
+    "license": null,
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/github-issues-sync"
+  },
+  {
+    "id": "linear",
+    "name": "Linear",
+    "summary": "Push and import Linear issues. Sync comments and show Linear references in Paperclip.",
+    "repo": "https://github.com/Oldharlem/paperclip-linear-plugin",
+    "npm": "@oldharlem/paperclip-plugin-linear",
+    "version": null,
+    "license": null,
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/linear"
+  },
+  {
+    "id": "aperture",
+    "name": "Paperclip Aperture",
+    "summary": "Sort approvals and activity into now, next and ambient in the Focus view.",
+    "repo": "https://github.com/tomismeta/paperclip-aperture",
+    "npm": "@tomismeta/paperclip-aperture",
+    "version": "0.6.0",
+    "license": null,
+    "category": "Operations",
+    "topics": [
+      "approvals"
+    ],
+    "review": "tested",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/aperture"
+  },
+  {
+    "id": "slack",
+    "name": "Slack Chat OS",
+    "summary": "Get notifications, handle approvals, run commands and talk to agents in Slack.",
+    "repo": "https://github.com/mvanhorn/paperclip-plugin-slack",
+    "npm": "paperclip-plugin-slack",
+    "version": null,
+    "license": null,
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/slack"
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram Bot",
+    "summary": "Get Telegram notifications, run bot commands, handle approvals and route replies.",
+    "repo": "https://github.com/mvanhorn/paperclip-plugin-telegram",
+    "npm": "paperclip-plugin-telegram",
+    "version": null,
+    "license": null,
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/telegram"
+  },
+  {
+    "id": "discord",
+    "name": "Discord Bot",
+    "summary": "Get Discord notifications, run slash commands, handle approvals and map channels to companies.",
+    "repo": "https://github.com/mvanhorn/paperclip-plugin-discord",
+    "npm": "paperclip-plugin-discord",
+    "version": null,
+    "license": null,
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/discord"
+  },
+  {
+    "id": "obsidian-paperclip",
+    "name": "Obsidian Paperclip",
+    "summary": "Browse issues, add comments, assign issues and use a kanban view in Obsidian.",
+    "repo": "https://github.com/istib/obsidian-paperclip",
+    "npm": null,
+    "version": null,
+    "license": null,
+    "category": "Companion apps",
+    "topics": [
+      "memory"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/obsidian-paperclip"
+  },
+  {
+    "id": "agent-analytics-live",
+    "name": "Agent Analytics Live",
+    "summary": "See live website traffic in a page and widget. Each company has its own settings.",
+    "repo": "https://github.com/Agent-Analytics/paperclip-live-analytics-plugin",
+    "npm": "@agent-analytics/paperclip-live-analytics-plugin",
+    "version": null,
+    "license": null,
+    "category": "Reporting",
+    "topics": [
+      "analytics"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/agent-analytics-live"
+  },
+  {
+    "id": "chat",
+    "name": "Chat",
+    "summary": "Chat through Paperclip agent sessions with threads, slash commands and streamed responses.",
+    "repo": "https://github.com/webprismdevin/paperclip-plugin-chat",
+    "npm": null,
+    "version": null,
+    "license": null,
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/chat"
+  },
+  {
+    "id": "file-browser",
+    "name": "File Browser",
+    "summary": "Browse and edit project workspace files from a project tab.",
+    "repo": "https://github.com/undefined",
+    "npm": null,
+    "version": null,
+    "license": null,
+    "category": "Examples",
+    "topics": [
+      "developer-examples"
+    ],
+    "review": "official",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/file-browser"
+  },
+  {
+    "id": "hello-world",
+    "name": "Hello World",
+    "summary": "Start with a minimal plugin that adds one dashboard widget.",
+    "repo": "https://github.com/undefined",
+    "npm": null,
+    "version": null,
+    "license": null,
+    "category": "Examples",
+    "topics": [
+      "developer-examples"
+    ],
+    "review": "official",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/hello-world"
+  },
+  {
+    "id": "kitchen-sink",
+    "name": "Kitchen Sink",
+    "summary": "Explore plugin pages, widgets, settings, jobs and webhooks in one development example.",
+    "repo": "https://github.com/undefined",
+    "npm": null,
+    "version": null,
+    "license": null,
+    "category": "Examples",
+    "topics": [
+      "developer-examples"
+    ],
+    "review": "official",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/kitchen-sink"
+  },
+  {
+    "id": "agent-pixels",
+    "name": "Agent Pixels",
+    "summary": "Watch Paperclip agents work and idle in a pixel-art office.",
+    "repo": "https://github.com/gcampton/Agent-Pixels",
+    "npm": null,
+    "version": "0.1.0",
+    "license": null,
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/agent-pixels"
+  },
+  {
+    "id": "acp-runtime",
+    "name": "ACP Runtime",
+    "summary": "Run coding-agent sessions from chat through Agent Client Protocol.",
+    "repo": "https://github.com/mvanhorn/paperclip-plugin-acp",
+    "npm": "paperclip-plugin-acp",
+    "version": "0.7.1",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging",
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/acp-runtime"
+  },
+  {
+    "id": "agentveil",
+    "name": "AgentVeil Advisory Signals",
+    "summary": "Add advisory reputation and delegation signals to agent workflows.",
+    "repo": "https://github.com/agentveil-protocol/paperclip-plugin-avp",
+    "npm": "paperclip-plugin-avp",
+    "version": "1.0.3",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/agentveil"
+  },
+  {
+    "id": "writbase",
+    "name": "WritBase Connector",
+    "summary": "Sync Paperclip issues and WritBase tasks in one or both directions.",
+    "repo": "https://github.com/Writbase/paperclip-plugin-writbase",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "Apache-2.0",
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/writbase"
+  },
+  {
+    "id": "hindsight",
+    "name": "Hindsight Memory",
+    "summary": "Recall context before agent runs and retain comments in persistent memory.",
+    "repo": "https://github.com/vectorize-io/hindsight",
+    "npm": "@vectorize-io/hindsight-paperclip",
+    "version": "0.4.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "memory"
+    ],
+    "review": "reviewed",
+    "listedOn": null,
+    "page": "https://paperclip.businesspress.io/plugins/hindsight"
+  },
+  {
+    "id": "google-chat",
+    "name": "Google Chat",
+    "summary": "Send Paperclip notifications and briefings to Google Chat spaces.",
+    "repo": "https://github.com/measured-assets/paperclip-plugin-google-chat",
+    "npm": "paperclip-plugin-google-chat",
+    "version": "0.1.3",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/google-chat"
+  },
+  {
+    "id": "trello-sync",
+    "name": "Trello Sync",
+    "summary": "Keep Paperclip issues and Trello cards in sync.",
+    "repo": "https://github.com/Wizarck/paperclip-plugin-trello-2way-sync",
+    "npm": null,
+    "version": "1.0.0",
+    "license": "MIT",
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/trello-sync"
+  },
+  {
+    "id": "goals-workspace",
+    "name": "Goals Workspace",
+    "summary": "Manage goal owners, hierarchy, linked work and progress in one workspace.",
+    "repo": "https://github.com/marospekarik/paperclip-goals-workspace",
+    "npm": "paperclip-goals-workspace",
+    "version": "1.2.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "analytics",
+      "company-operations"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/goals-workspace"
+  },
+  {
+    "id": "glasser",
+    "name": "Glasser",
+    "summary": "Give agents web, company, contact, SEO and social research tools.",
+    "repo": "https://github.com/glasser-ai/paperclip-plugin-glasser",
+    "npm": "paperclip-plugin-glasser",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/glasser"
+  },
+  {
+    "id": "codegraph",
+    "name": "CodeGraph",
+    "summary": "Let agents explore indexed code with company and project access rules.",
+    "repo": "https://github.com/conreo/paperclip-codegraph",
+    "npm": "paperclip-codegraph",
+    "version": "0.12.8",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "memory"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/codegraph"
+  },
+  {
+    "id": "knowledge-base",
+    "name": "Knowledge Base",
+    "summary": "Manage searchable company documents and collection access from Paperclip.",
+    "repo": "https://github.com/senadaruc/paperclip-knowledge-base",
+    "npm": "paperclip-plugin-knowledge-base",
+    "version": "0.2.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "memory"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/knowledge-base"
+  },
+  {
+    "id": "docs",
+    "name": "Docs",
+    "summary": "Read project Markdown docs inside Paperclip and through agent tools.",
+    "repo": "https://github.com/xzamiska/paperclip-plugin-docs",
+    "npm": "@zaso/paperclip-plugin-docs",
+    "version": "0.2.1",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "memory"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/docs"
+  },
+  {
+    "id": "tickler",
+    "name": "Tickler",
+    "summary": "See approvals, questions and stalled work across companies in one queue.",
+    "repo": "https://github.com/nickallevato/paperclip-tickler",
+    "npm": "paperclip-plugin-tickler",
+    "version": "0.23.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "approvals"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/tickler"
+  },
+  {
+    "id": "honcho-memory",
+    "name": "Honcho Memory",
+    "summary": "Sync issue memory to Honcho and retrieve it through agent tools.",
+    "repo": "https://github.com/plastic-labs/paperclip-honcho",
+    "npm": "@honcho-ai/paperclip-honcho",
+    "version": "0.1.4",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "memory"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/honcho-memory"
+  },
+  {
+    "id": "slack-socket",
+    "name": "Slack (Socket Mode)",
+    "summary": "Chat with agents and handle Paperclip updates in Slack over Socket Mode.",
+    "repo": "https://github.com/0xCVH/paperclip-plugin-slack-socket",
+    "npm": "paperclip-plugin-slack-socket",
+    "version": "0.13.1",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/slack-socket"
+  },
+  {
+    "id": "workflow-studio",
+    "name": "Workflow Studio",
+    "summary": "Design visual workflows and publish them as company skills.",
+    "repo": "https://github.com/Vladick-Pick/paperclip-plugin-workflow-studio",
+    "npm": "@vlbog/paperclip-plugin-workflow-studio",
+    "version": "0.1.3",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/workflow-studio"
+  },
+  {
+    "id": "raycast-paperclip",
+    "name": "Paperclip for Raycast",
+    "summary": "Search, review and create Paperclip issues from Raycast.",
+    "repo": "https://github.com/istib/raycast-paperclipai",
+    "npm": null,
+    "version": null,
+    "license": "MIT",
+    "category": "Companion apps",
+    "topics": [],
+    "review": "reviewed",
+    "listedOn": "2026-10-09",
+    "page": "https://paperclip.businesspress.io/plugins/raycast-paperclip"
+  },
+  {
+    "id": "matrix-chat",
+    "name": "Matrix Chat Bridge",
+    "summary": "Chat with your Paperclip agents in Matrix rooms and DMs.",
+    "repo": "https://github.com/namhtpyn/paperclip-plugin-matrix-chat",
+    "npm": "paperclip-plugin-matrix-chat",
+    "version": "0.5.1",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/matrix-chat"
+  },
+  {
+    "id": "gitea",
+    "name": "Gitea",
+    "summary": "Turn Gitea issues and pull requests into linked Paperclip issues.",
+    "repo": "https://github.com/namhtpyn/paperclip-plugin-gitea",
+    "npm": "paperclip-plugin-gitea",
+    "version": "1.0.3",
+    "license": "MIT",
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/gitea"
+  },
+  {
+    "id": "forgejo",
+    "name": "Forgejo",
+    "summary": "Gives agents tools for Forgejo issues, pull requests and files.",
+    "repo": "https://github.com/thomas-elliott/paperclip-plugin-forgejo",
+    "npm": "@thomas-elliott/paperclip-plugin-forgejo",
+    "version": "0.3.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "issue-sync",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/forgejo"
+  },
+  {
+    "id": "nextcloud-identity",
+    "name": "Nextcloud identity",
+    "summary": "Give each agent its own Nextcloud account, mailbox and MCP connection.",
+    "repo": "https://github.com/deltadrai/paperclipped-nextcloud",
+    "npm": "paperclipped-nextcloud",
+    "version": "0.2.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/nextcloud-identity"
+  },
+  {
+    "id": "botarmor-gate",
+    "name": "BotArmor Gate",
+    "summary": "Audit a new agent’s instructions before you approve the hire.",
+    "repo": "https://github.com/sidorenkav-collab/paperclip-plugin-botarmor",
+    "npm": "paperclip-plugin-botarmor",
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "approvals",
+      "agent-safety"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/botarmor-gate"
+  },
+  {
+    "id": "boardroom",
+    "name": "Boardroom",
+    "summary": "Put several agents in one discussion, run it in rounds and record the decision.",
+    "repo": "https://github.com/MdAamirG/paperclip-plugin-boardroom",
+    "npm": "paperclip-plugin-boardroom",
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/boardroom"
+  },
+  {
+    "id": "routines-calendar",
+    "name": "Routines Calendar",
+    "summary": "See when your routines are scheduled to run, by month, week or day.",
+    "repo": "https://github.com/calonmerc/paperclip-routines-calendar",
+    "npm": "paperclip-routines-calendar",
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/routines-calendar"
+  },
+  {
+    "id": "advanced-budgeting",
+    "name": "Advanced Budgeting",
+    "summary": "Set monthly budgets per project for API spend and subscription plans.",
+    "repo": "https://github.com/mzaferyahsi/paperclip-plugin-advanced-budgeting",
+    "npm": "paperclip-plugin-advanced-budgeting",
+    "version": "0.10.5",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/advanced-budgeting"
+  },
+  {
+    "id": "agent-ledger",
+    "name": "Agent Ledger",
+    "summary": "See each agent’s models, token use and estimated cost, rolled up the org chart.",
+    "repo": "https://github.com/mzaferyahsi/paperclip-plugin-agent-ledger",
+    "npm": "paperclip-plugin-agent-ledger",
+    "version": "0.6.2",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/agent-ledger"
+  },
+  {
+    "id": "board-global",
+    "name": "Board global",
+    "summary": "See issues and dashboards from every company on one board.",
+    "repo": "https://github.com/jstm-co/paperclip-plugin-board-global",
+    "npm": "paperclip-plugin-board-global",
+    "version": "2026.1122.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations",
+      "dashboards"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/board-global"
+  },
+  {
+    "id": "oficina-global",
+    "name": "Oficina global",
+    "summary": "See agents from every company in a pixel-art office and answer them there.",
+    "repo": "https://github.com/jstm-co/oficina-global",
+    "npm": "paperclip-plugin-oficina-global",
+    "version": "2026.1122.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/oficina-global"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "summary": "Let agents run n8n workflows, and let n8n open issues in Paperclip.",
+    "repo": "https://github.com/domgolonka/paperclip-plugin-n8n",
+    "npm": "@domgolonka/paperclip-plugin-n8n",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-tools",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/n8n"
+  },
+  {
+    "id": "sanity",
+    "name": "Sanity",
+    "summary": "Let agents query, draft and publish content in Sanity.",
+    "repo": "https://github.com/domgolonka/paperclip-plugin-sanity",
+    "npm": "@domgolonka/paperclip-plugin-sanity",
+    "version": "0.2.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/sanity"
+  },
+  {
+    "id": "instantly",
+    "name": "Instantly",
+    "summary": "Let agents work your Instantly campaigns and turn lead replies into issues.",
+    "repo": "https://github.com/domgolonka/paperclip-plugin-instantly",
+    "npm": "@domgolonka/paperclip-plugin-instantly",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/instantly"
+  },
+  {
+    "id": "openshell-sandbox",
+    "name": "OpenShell Sandbox Provider",
+    "summary": "Run Paperclip sandbox environments on NVIDIA OpenShell.",
+    "repo": "https://github.com/everlastingcrown/paperclip-openshell-sandbox",
+    "npm": "@everlastingcrown/paperclip-openshell-sandbox",
+    "version": "1.2.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety",
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/openshell-sandbox"
+  },
+  {
+    "id": "paperclip-office",
+    "name": "Office",
+    "summary": "Watch your agents in a pixel-art office and answer what they’re waiting on.",
+    "repo": "https://github.com/Kshitijm7/paperclip-office",
+    "npm": "paperclip-office",
+    "version": "0.1.2",
+    "license": "Apache-2.0",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "tested",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/paperclip-office"
+  },
+  {
+    "id": "fan-out",
+    "name": "Fan-out",
+    "summary": "Run one skill over many items from a single primed Claude Code session.",
+    "repo": "https://github.com/Crowd-Cow/paperclip-plugin-fan-out",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-10-27",
+    "page": "https://paperclip.businesspress.io/plugins/fan-out"
+  },
+  {
+    "id": "mattermost",
+    "name": "Mattermost",
+    "summary": "Give every agent its own Mattermost bot, with approval buttons and live progress.",
+    "repo": "https://github.com/hmseeb/paperclip-plugin-mattermost",
+    "npm": "paperclip-plugin-mattermost",
+    "version": "0.31.0",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/mattermost"
+  },
+  {
+    "id": "agent-computer",
+    "name": "Agent computer",
+    "summary": "Give each agent a browser that keeps its logins, and take over when it needs you.",
+    "repo": "https://github.com/hmseeb/paperclip-plugin-agent-computer",
+    "npm": "paperclip-plugin-agent-computer",
+    "version": "0.9.3",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/agent-computer"
+  },
+  {
+    "id": "matrix",
+    "name": "Matrix",
+    "summary": "Follow issues, decide approvals and ask for work from Matrix rooms.",
+    "repo": "https://github.com/thomas-elliott/paperclip-plugin-matrix",
+    "npm": "@thomas-elliott/paperclip-plugin-matrix",
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/matrix"
+  },
+  {
+    "id": "org-accent",
+    "name": "Org Accent",
+    "summary": "Give each company its own accent color so you always know where you are.",
+    "repo": "https://github.com/TrasteCC/paperclip-plugin-org-accent",
+    "npm": "paperclip-plugin-org-accent",
+    "version": "0.5.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations",
+      "voice-and-display"
+    ],
+    "review": "tested",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/org-accent"
+  },
+  {
+    "id": "scheduled-tasks",
+    "name": "Scheduled Tasks",
+    "summary": "Write a task now and have its agent start it on the date you pick.",
+    "repo": "https://github.com/TrasteCC/paperclip-plugin-task-scheduler",
+    "npm": "paperclip-plugin-task-scheduler",
+    "version": "0.2.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "tested",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/scheduled-tasks"
+  },
+  {
+    "id": "azure-devops",
+    "name": "Azure DevOps",
+    "summary": "Bring Azure DevOps pull requests, work items and builds into Paperclip issues.",
+    "repo": "https://github.com/mzaferyahsi/paperclip-plugin-azure-devops",
+    "npm": "paperclip-plugin-azure-devops",
+    "version": "0.17.0",
+    "license": "MIT",
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/azure-devops"
+  },
+  {
+    "id": "crashdesk",
+    "name": "Crashdesk",
+    "summary": "See your top Sentry errors in Paperclip and hand any of them to an agent.",
+    "repo": "https://github.com/ozgurlg/paperclip-plugin-crashdesk",
+    "npm": "paperclip-plugin-crashdesk",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/crashdesk"
+  },
+  {
+    "id": "visibly-ai",
+    "name": "Visibly AI",
+    "summary": "Give agents live SEO data: Search Console, keywords, SERPs, backlinks and PageSpeed.",
+    "repo": "https://github.com/AntonioBlago/paperclip-plugin-visibly-ai",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/visibly-ai"
+  },
+  {
+    "id": "decision-triage",
+    "name": "Decision Triage",
+    "summary": "Hand new board decisions to a triage agent before they wait on a person.",
+    "repo": "https://github.com/LiterallyBlah/paperclip-plugin-decision-triage",
+    "npm": null,
+    "version": "0.3.4",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "approvals"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/decision-triage"
+  },
+  {
+    "id": "ntfy-decision-notifier",
+    "name": "ntfy Decision Notifier",
+    "summary": "Get a phone push from ntfy when a decision is waiting for you.",
+    "repo": "https://github.com/LiterallyBlah/paperclip-plugin-ntfy",
+    "npm": null,
+    "version": "0.4.2",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "approvals",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/ntfy-decision-notifier"
+  },
+  {
+    "id": "moltrust",
+    "name": "MolTrust",
+    "summary": "Give each agent a DID and check every spend against the company budget.",
+    "repo": "https://github.com/MoltyCel/paperclip-moltrust",
+    "npm": null,
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/moltrust"
+  },
+  {
+    "id": "task-graph",
+    "name": "Task Graph",
+    "summary": "See your projects, tasks, subtasks and blockers as an Obsidian-style graph.",
+    "repo": "https://github.com/Yuri-Gabriel/paperclip-task-graph",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/task-graph"
+  },
+  {
+    "id": "claude-accounts",
+    "name": "Claude Accounts",
+    "summary": "Track usage and spend per Claude subscription account, and switch the default.",
+    "repo": "https://github.com/rovshan/paperclip-plugin-claude-accounts",
+    "npm": null,
+    "version": "0.2.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/claude-accounts"
+  },
+  {
+    "id": "overlord",
+    "name": "Overlord",
+    "summary": "Watch your agents work in a pixel-art god game and command them from it.",
+    "repo": "https://github.com/axlroden/paperclip-overlord",
+    "npm": null,
+    "version": "0.5.4",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/overlord"
+  },
+  {
+    "id": "org-flow",
+    "name": "Org Flow",
+    "summary": "A live org chart showing who’s working on what, with animated handoffs.",
+    "repo": "https://github.com/franciuto/paperclip-org-flow",
+    "npm": null,
+    "version": "1.2.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/org-flow"
+  },
+  {
+    "id": "vigilante",
+    "name": "Vigilante",
+    "summary": "Find the one issue a chain of blocked work is stuck behind.",
+    "repo": "https://github.com/jstm-co/paperclip-plugin-vigilante",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/vigilante"
+  },
+  {
+    "id": "smart-router",
+    "name": "Smart Router",
+    "summary": "Pick the pool account and model for each new task, and see why it was chosen.",
+    "repo": "https://github.com/qadanm/paperclip-router",
+    "npm": null,
+    "version": "0.3.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/smart-router"
+  },
+  {
+    "id": "code-server",
+    "name": "Code Server",
+    "summary": "Open a task’s or project’s workspace in code-server without leaving Paperclip.",
+    "repo": "https://github.com/qnnp-me/paperclip-plugin-codeserver",
+    "npm": null,
+    "version": "0.6.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/code-server"
+  },
+  {
+    "id": "image-review",
+    "name": "Image review",
+    "summary": "Zoom into task images, mark them up and send the annotated copy back to the task.",
+    "repo": "https://github.com/srahmel/paperclip-image",
+    "npm": null,
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/image-review"
+  },
+  {
+    "id": "personal-task-board",
+    "name": "Personal Task Board",
+    "summary": "A private to-do board inside Paperclip, fed by an agent from Outlook, Teams and Fyxer.",
+    "repo": "https://github.com/srahmel/paperclip-personal-todo",
+    "npm": null,
+    "version": "0.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/personal-task-board"
+  },
+  {
+    "id": "paperclip-voice",
+    "name": "Paperclip Voice (Local)",
+    "summary": "Dictate comments and hear agent replies with local Whisper and Piper.",
+    "repo": "https://github.com/srahmel/paperclip-voice",
+    "npm": null,
+    "version": "0.2.0",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "self-hosted",
+      "voice-and-display"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/paperclip-voice"
+  },
+  {
+    "id": "dependency-graph",
+    "name": "Dependency Graph",
+    "summary": "See which tasks block which as a graph, and find the chains that are stuck.",
+    "repo": "https://github.com/Nevysha/paperclip-plugins",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/dependency-graph"
+  },
+  {
+    "id": "decision-log",
+    "name": "Decision Log",
+    "summary": "Review the decisions agents made without asking you, and overturn the wrong ones.",
+    "repo": "https://github.com/Nevysha/paperclip-plugins",
+    "npm": null,
+    "version": "0.3.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "approvals"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/decision-log"
+  },
+  {
+    "id": "token-lens",
+    "name": "Token Lens",
+    "summary": "Price subscription Claude usage at API rates, per agent, task, tool and merged line.",
+    "repo": "https://github.com/Nevysha/paperclip-plugins",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/token-lens"
+  },
+  {
+    "id": "approvals-button",
+    "name": "Approvals Button",
+    "summary": "An Approvals button in the header with a count of what’s waiting.",
+    "repo": "https://github.com/Nevysha/paperclip-plugins",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "approvals"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-11-27",
+    "page": "https://paperclip.businesspress.io/plugins/approvals-button"
+  },
+  {
+    "id": "cubicle",
+    "name": "Cubicle",
+    "summary": "A pixel-art office where agents sit down, work and raise a hand.",
+    "repo": "https://github.com/caglarutkuguler/cubicle",
+    "npm": "@caglarutkuguler/cubicle",
+    "version": "0.38.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/cubicle"
+  },
+  {
+    "id": "github-app",
+    "name": "GitHub",
+    "summary": "Gives agents one GitHub App identity, GitHub tools and webhook wakes.",
+    "repo": "https://github.com/alvarosanchez/paperclip-github-plugin",
+    "npm": "paperclip-github-plugin",
+    "version": "0.52.9",
+    "license": "Apache-2.0",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/github-app"
+  },
+  {
+    "id": "agent-usage-tracker",
+    "name": "Agent Usage Tracker",
+    "summary": "Shows how much of your Claude plan is left, to you and to your agents.",
+    "repo": "https://github.com/lacymorrow/paperclip-plugin-agent-usage",
+    "npm": "paperclip-plugin-agent-usage",
+    "version": "0.1.5",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/agent-usage-tracker"
+  },
+  {
+    "id": "company-wizard-community",
+    "name": "Company Wizard (starlein fork)",
+    "summary": "A maintained fork of Company Wizard: build an agent company from templates.",
+    "repo": "https://github.com/starlein/paperclip-plugin-company-wizard",
+    "npm": "@starlein/paperclip-plugin-company-wizard",
+    "version": "0.8.4",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/company-wizard-community"
+  },
+  {
+    "id": "run-queue",
+    "name": "Run queue",
+    "summary": "Limits how many tasks run at once in a project and queues the rest.",
+    "repo": "https://github.com/CodeRunShip/paperclip-run-queue",
+    "npm": "@coderunship/paperclip-run-queue",
+    "version": "0.3.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "usage-and-cost",
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/run-queue"
+  },
+  {
+    "id": "hermes-kubernetes",
+    "name": "Hermes Kubernetes",
+    "summary": "Runs each Hermes agent in its own Kubernetes pod, managed from Paperclip.",
+    "repo": "https://github.com/arretadobit/paperclip-hermes-kubernetes",
+    "npm": "@arretadobit/paperclip-hermes-kubernetes",
+    "version": "0.10.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety",
+      "sandboxes",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/hermes-kubernetes"
+  },
+  {
+    "id": "openclaw-kubernetes",
+    "name": "OpenClaw Kubernetes",
+    "summary": "Runs each OpenClaw agent in its own Kubernetes pod, managed from Paperclip.",
+    "repo": "https://github.com/arretadobit/paperclip-openclaw-kubernetes",
+    "npm": "@arretadobit/paperclip-openclaw-kubernetes",
+    "version": "0.3.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety",
+      "sandboxes",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/openclaw-kubernetes"
+  },
+  {
+    "id": "agents-3d",
+    "name": "Agents 3D",
+    "summary": "Your agents and tickets as a small, live 3D village.",
+    "repo": "https://github.com/salocin0430/paperclip-plugin-agents-3d",
+    "npm": "paperclip-plugin-agents-3d",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/agents-3d"
+  },
+  {
+    "id": "datacircle",
+    "name": "Datacircle",
+    "summary": "Lets agents compare sales and marketing data APIs by score and price.",
+    "repo": "https://github.com/waynehamadi/paperclip-datacircle",
+    "npm": "@datacircle/paperclip",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/datacircle"
+  },
+  {
+    "id": "beads-status",
+    "name": "Beads (bd) status",
+    "summary": "Shows the live status of beads issues next to your Paperclip tasks.",
+    "repo": "https://github.com/Kaimoku-Technologies/paperclip-beads",
+    "npm": "@kaimoku/paperclip-beads-plugin",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/beads-status"
+  },
+  {
+    "id": "task-outcomes",
+    "name": "Task Outcomes",
+    "summary": "Checks what a finished task delivered and what’s blocking the rest.",
+    "repo": "https://github.com/srahmel/paperclip-task-outcomes",
+    "npm": null,
+    "version": "0.3.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/task-outcomes"
+  },
+  {
+    "id": "dokploy-sandbox",
+    "name": "Dokploy Sandbox Provider",
+    "summary": "Runs agent work in short-lived containers on your Dokploy server.",
+    "repo": "https://github.com/satriachandrayw/paperclip-plugin-dokploy-sandbox",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "agent-safety",
+      "sandboxes",
+      "self-hosted"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/dokploy-sandbox"
+  },
+  {
+    "id": "postyard",
+    "name": "Postyard",
+    "summary": "Lets agents read your mailboxes and write reply drafts you send yourself.",
+    "repo": "https://github.com/postyard-mail/paperclip-plugin",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/postyard"
+  },
+  {
+    "id": "ai-connection-router",
+    "name": "Reference AI connection router",
+    "summary": "Spreads new tasks over a pool of AI accounts.",
+    "repo": "https://github.com/LiterallyBlah/paperclip-plugin-ai-connection-router",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/ai-connection-router"
+  },
+  {
+    "id": "xquik",
+    "name": "Xquik",
+    "summary": "Lets agents search posts, profiles and trends on X.",
+    "repo": "https://github.com/Xquik-dev/paperclip-plugin-xquik",
+    "npm": "@xquik/paperclip-plugin-xquik",
+    "version": "0.2.1",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/xquik"
+  },
+  {
+    "id": "smart-router-srahmel",
+    "name": "Smart Router (srahmel)",
+    "summary": "Moves agents to another model or CLI when a subscription runs out.",
+    "repo": "https://github.com/srahmel/paperclip-smart-router",
+    "npm": null,
+    "version": "0.7.7",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/smart-router-srahmel"
+  },
+  {
+    "id": "kujo",
+    "name": "Kujo — Reviewable Agent Work",
+    "summary": "Helps agents pick context and helps you review what they changed.",
+    "repo": "https://github.com/kujolang/paperclip",
+    "npm": "@kujolang/paperclip",
+    "version": "0.3.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/kujo"
+  },
+  {
+    "id": "investigations",
+    "name": "Investigations",
+    "summary": "Keeps one agent in charge while others gather evidence.",
+    "repo": "https://github.com/Matt-Mc/Paperclip-Investigations",
+    "npm": null,
+    "version": "0.2.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-19",
+    "page": "https://paperclip.businesspress.io/plugins/investigations"
+  },
+  {
+    "id": "paperclip-dictation",
+    "name": "Paperclip Dictation",
+    "summary": "Speak into any Paperclip text field. The speech is recognised on your own server.",
+    "repo": "https://github.com/onpaj/paperclip-dictation",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "voice-and-display"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/paperclip-dictation"
+  },
+  {
+    "id": "text-to-speech",
+    "name": "Text to Speech",
+    "summary": "A play button that reads tasks and comments aloud.",
+    "repo": "https://github.com/denour/paperclip-plugin-tts",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "voice-and-display"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/text-to-speech"
+  },
+  {
+    "id": "graphify",
+    "name": "Graphify",
+    "summary": "Shows a project’s code as a map, and lets agents ask it questions.",
+    "repo": "https://github.com/croakingtoad/paperclip-graphify-plugin",
+    "npm": "@mosquitohawk/paperclipai-graphify-plugin",
+    "version": "0.8.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/graphify"
+  },
+  {
+    "id": "gsd-progress",
+    "name": "GSD Progress",
+    "summary": "Shows GSD phases, milestones and checks inside Paperclip.",
+    "repo": "https://github.com/AhsanAyaz/paperclip-plugin-gsd",
+    "npm": "@codewithahsan/paperclip-plugin-gsd",
+    "version": "0.1.2",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/gsd-progress"
+  },
+  {
+    "id": "jev-triage",
+    "name": "Jev Issue Triage",
+    "summary": "Suggests who should take a new task and how urgent it is.",
+    "repo": "https://github.com/zczy318-products/paperclip-plugin-jev",
+    "npm": "paperclip-plugin-jev",
+    "version": "0.3.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/jev-triage"
+  },
+  {
+    "id": "bulk-model-switcher",
+    "name": "Bulk Model Switcher",
+    "summary": "Change the model or effort of many agents at once.",
+    "repo": "https://github.com/herrhelms/bulk-model-switcher",
+    "npm": "@herrhelms/bulk-model-switcher",
+    "version": "0.0.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/bulk-model-switcher"
+  },
+  {
+    "id": "atlassian-intake",
+    "name": "Atlassian Source Intake",
+    "summary": "Keeps track of new comments on the Jira and Confluence pages your agents work from.",
+    "repo": "https://github.com/dalebaldwin/paperclip-plugin-atlassian",
+    "npm": "paperclip-plugin-atlassian",
+    "version": "0.1.14",
+    "license": "MIT",
+    "category": "Issue sync",
+    "topics": [
+      "issue-sync"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/atlassian-intake"
+  },
+  {
+    "id": "design-viewer",
+    "name": "Design Viewer",
+    "summary": "Look at agent-made designs in Paperclip and pin feedback on them.",
+    "repo": "https://github.com/OneNomad-LLC/paperclip-plugin-design",
+    "npm": "@onenomad/paperclip-plugin-design",
+    "version": "0.5.0",
+    "license": "Apache-2.0",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools",
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/design-viewer"
+  },
+  {
+    "id": "github-pull-requests",
+    "name": "GitHub Pull Requests",
+    "summary": "See a task’s pull requests, and let its agent open one.",
+    "repo": "https://github.com/OneNomad-LLC/paperclip-plugin-github",
+    "npm": "@onenomad/paperclip-plugin-github",
+    "version": "0.1.0",
+    "license": "Apache-2.0",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/github-pull-requests"
+  },
+  {
+    "id": "open-in-editor",
+    "name": "Open in Editor",
+    "summary": "Open a task’s folder in IntelliJ IDEA or VS Code.",
+    "repo": "https://github.com/alvarosanchez/paperclip-editor-plugin",
+    "npm": "paperclip-editor-plugin",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "voice-and-display"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/open-in-editor"
+  },
+  {
+    "id": "clippy",
+    "name": "Clippy",
+    "summary": "Turns Paperclip’s pop-up messages into a Clippy-style assistant.",
+    "repo": "https://github.com/alvarosanchez/paperclip-clippy-plugin",
+    "npm": "paperclip-clippy-plugin",
+    "version": "0.1.0",
+    "license": "Apache-2.0",
+    "category": "Operations",
+    "topics": [
+      "voice-and-display"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/clippy"
+  },
+  {
+    "id": "paperclip-lang",
+    "name": "Paperclip Lang",
+    "summary": "Shows Paperclip in Chinese, Japanese, Korean, German or French.",
+    "repo": "https://github.com/hinet/paperclip-lang",
+    "npm": "paperclip-lang",
+    "version": "1.0.5",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "voice-and-display"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/paperclip-lang"
+  },
+  {
+    "id": "line",
+    "name": "LINE Bridge",
+    "summary": "Connects LINE chats to Paperclip tasks and agents.",
+    "repo": "https://github.com/Bandruption-Platform/paperclip-plugin-line",
+    "npm": "paperclip-plugin-line",
+    "version": "1.0.0",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/line"
+  },
+  {
+    "id": "telegram-enhanced",
+    "name": "Telegram Enhanced",
+    "summary": "A Telegram bot with approvals, voice notes, group topics and your own commands.",
+    "repo": "https://github.com/odience-network/paperclip-plugin-telegram-enhanced",
+    "npm": "@odience-network/paperclip-plugin-telegram-enhanced",
+    "version": "0.5.2",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/telegram-enhanced"
+  },
+  {
+    "id": "whatsapp-evolution",
+    "name": "WhatsApp (Evolution API)",
+    "summary": "Agents ask questions in a WhatsApp group and get your answer back on the task.",
+    "repo": "https://github.com/maciek1992/paperclip-plugin-whatsapp-evolution",
+    "npm": null,
+    "version": "0.2.2",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/whatsapp-evolution"
+  },
+  {
+    "id": "twexapi",
+    "name": "TwexAPI for X",
+    "summary": "Lets agents search X posts, profiles and trends.",
+    "repo": "https://github.com/twexapi-dev/paperclip-plugin-x-api-scraper",
+    "npm": "@twexapi-dev/paperclip-plugin-x-api-scraper",
+    "version": "0.1.2",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/twexapi"
+  },
+  {
+    "id": "aws-ssm",
+    "name": "AWS SSM Environment",
+    "summary": "Runs agents on your own AWS server, with no open ports or SSH keys.",
+    "repo": "https://github.com/tylerwalts/paperclip-plugin-aws-ssm-environment",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/aws-ssm"
+  },
+  {
+    "id": "sandbox-daytona",
+    "name": "Daytona Sandbox",
+    "summary": "Paperclip’s own plugin for running agents in Daytona sandboxes.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-daytona",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-daytona"
+  },
+  {
+    "id": "sandbox-e2b",
+    "name": "E2B Sandbox",
+    "summary": "Paperclip’s own plugin for running agents in E2B cloud sandboxes.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-e2b",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-e2b"
+  },
+  {
+    "id": "sandbox-cloudflare",
+    "name": "Cloudflare Sandbox",
+    "summary": "Paperclip’s own plugin for running agents in Cloudflare sandboxes.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-cloudflare-sandbox",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-cloudflare"
+  },
+  {
+    "id": "sandbox-kubernetes",
+    "name": "Kubernetes Sandbox",
+    "summary": "Paperclip’s own plugin for running agents in your Kubernetes cluster.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-kubernetes",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-kubernetes"
+  },
+  {
+    "id": "sandbox-modal",
+    "name": "Modal Sandbox",
+    "summary": "Paperclip’s own plugin for running agents in Modal sandboxes.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-modal",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-modal"
+  },
+  {
+    "id": "sandbox-exe-dev",
+    "name": "exe.dev Sandbox",
+    "summary": "Paperclip’s own plugin for running agents on exe.dev virtual machines.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-exe-dev",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-exe-dev"
+  },
+  {
+    "id": "sandbox-novita",
+    "name": "Novita Sandbox",
+    "summary": "Paperclip’s own plugin for running agents in Novita sandboxes.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-novita-sandbox",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-novita"
+  },
+  {
+    "id": "sandbox-boxd",
+    "name": "boxd Sandbox",
+    "summary": "Paperclip’s own plugin for running agents on boxd machines.",
+    "repo": "https://github.com/paperclipai/paperclip",
+    "npm": "@paperclipai/plugin-boxd",
+    "version": "2026.1214.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-21",
+    "page": "https://paperclip.businesspress.io/plugins/sandbox-boxd"
+  }
+]

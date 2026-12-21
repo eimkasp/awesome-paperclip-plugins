@@ -1,0 +1,30 @@
+name: Suggest or fix a plugin
+description: Add a plugin, or tell us that something in the list is wrong.
+title: "Plugin: "
+body:
+  - type: input
+    id: repo
+    attributes:
+      label: Plugin repository
+      placeholder: https://github.com/you/paperclip-plugin-example
+    validations:
+      required: true
+  - type: input
+    id: npm
+    attributes:
+      label: npm name
+      description: Leave this empty if it isn't on npm.
+  - type: textarea
+    id: what
+    attributes:
+      label: What does it do, or what should we change?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: For a new plugin
+      options:
+        - label: The source code is public
+        - label: It has a licence
+        - label: The README explains how to install it
