@@ -262,3 +262,7 @@ We’ve seen these but haven’t added them. The reason is next to each one, as 
 [Open an issue](https://github.com/eimkasp/awesome-paperclip-plugins/issues/new/choose) or use the [submission form](https://paperclip.businesspress.io/submit). We need public source code, a licence, a Paperclip plugin manifest and install steps. If it’s on npm, the package has to match the repo.
 
 The tables come from the directory’s catalogue, so please don’t edit this file by hand. The same data is in [plugins.json](plugins.json).
+
+## Licence
+
+This list and plugins.json are under [CC BY 4.0](LICENSE). You can reuse and change them, also commercially, as long as you credit [Paperclip Plugins](https://paperclip.businesspress.io), link to the licence and say if you changed anything. The plugins themselves have their own licences.
