@@ -1906,5 +1906,165 @@
     "review": "reviewed",
     "listedOn": "2026-12-21",
     "page": "https://paperclip.businesspress.io/plugins/sandbox-boxd"
+  },
+  {
+    "id": "org-file-manager",
+    "name": "Organization File Manager",
+    "summary": "Browse and edit a company’s workspaces, agent instructions and artifacts on one page.",
+    "repo": "https://github.com/stephpaso/paperclip-org-file-manager",
+    "npm": "paperclip-plugin-organization-file-manager",
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/org-file-manager"
+  },
+  {
+    "id": "usage-pricing",
+    "name": "Usage Pricing",
+    "summary": "Puts a price on agent usage that Paperclip shows as $0.",
+    "repo": "https://github.com/Alroze/paperclip-plugin-usage-pricing",
+    "npm": null,
+    "version": "0.4.1",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "usage-and-cost"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/usage-pricing"
+  },
+  {
+    "id": "project-overview",
+    "name": "Project overview",
+    "summary": "A plain-language status page for each project, and one rollup of them all.",
+    "repo": "https://github.com/Alroze/paperclip-plugin-portfolio",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Reporting",
+    "topics": [
+      "dashboards"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/project-overview"
+  },
+  {
+    "id": "paperclip-browser",
+    "name": "Paperclip Browser",
+    "summary": "A real Chromium on your Paperclip server that you and your agents both use.",
+    "repo": "https://github.com/deadfish-labs/paperclip-plugin-browser",
+    "npm": null,
+    "version": "0.7.1",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/paperclip-browser"
+  },
+  {
+    "id": "orca-bridge",
+    "name": "Orca worker bridge",
+    "summary": "Agents start Orca coding workers and get woken up when one finishes.",
+    "repo": "https://github.com/Alroze/paperclip-plugin-orca",
+    "npm": null,
+    "version": "0.13.0",
+    "license": "MIT",
+    "category": "Agent tools",
+    "topics": [
+      "agent-tools"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/orca-bridge"
+  },
+  {
+    "id": "phone-notify",
+    "name": "Phone notifications",
+    "summary": "Push alerts on your phone through ntfy when an agent needs you.",
+    "repo": "https://github.com/guilherme439/paperclip-plugin-notify",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/phone-notify"
+  },
+  {
+    "id": "mattermost-agent",
+    "name": "Mattermost agent",
+    "summary": "Talk to your Paperclip agents from Mattermost with mentions and direct messages.",
+    "repo": "https://github.com/valuaid/paperclip-plugin-mattermost-agent",
+    "npm": null,
+    "version": "0.1.0",
+    "license": "MIT",
+    "category": "Communication",
+    "topics": [
+      "messaging"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/mattermost-agent"
+  },
+  {
+    "id": "podman-sandbox",
+    "name": "Podman Sandbox",
+    "summary": "Runs each agent run in its own rootless Podman container on your server.",
+    "repo": "https://github.com/reytech-foundry/paperclip-podman-adapter",
+    "npm": null,
+    "version": "1.1.1",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "sandboxes"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/podman-sandbox"
+  },
+  {
+    "id": "starred-issues",
+    "name": "Starred Issues",
+    "summary": "Star tasks for yourself and open them from one list.",
+    "repo": "https://github.com/robertdevore/paperclip-starred-issues",
+    "npm": null,
+    "version": "0.1.3",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/starred-issues"
+  },
+  {
+    "id": "goal-issues",
+    "name": "Goal Issues",
+    "summary": "See and link the tasks behind each goal.",
+    "repo": "https://github.com/robertdevore/paperclip-goal-issues",
+    "npm": null,
+    "version": "0.1.2",
+    "license": "MIT",
+    "category": "Operations",
+    "topics": [
+      "company-operations"
+    ],
+    "review": "reviewed",
+    "listedOn": "2026-12-29",
+    "page": "https://paperclip.businesspress.io/plugins/goal-issues"
   }
 ]

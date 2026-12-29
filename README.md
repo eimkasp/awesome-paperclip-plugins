@@ -1,25 +1,25 @@
 # Awesome Paperclip Plugins
 
-A list of 118 plugins for [Paperclip](https://github.com/paperclipai/paperclip), the open source app for running a team of AI agents. Every entry links to its source code. [Browse them with screenshots and setup steps](https://paperclip.businesspress.io).
+A list of 128 plugins for [Paperclip](https://github.com/paperclipai/paperclip), the open source app for running a team of AI agents. Every entry links to its source code. [Browse them with screenshots and setup steps](https://paperclip.businesspress.io).
 
-Updated 2026-12-21. This is an independent list, not run by the Paperclip team.
+Updated 2026-12-29. This is an independent list, not run by the Paperclip team.
 
 - [Agent safety & identity](#agent-safety--identity) (3)
-- [Agent tools](#agent-tools) (13)
+- [Agent tools](#agent-tools) (15)
 - [Analytics & reporting](#analytics--reporting) (5)
 - [Approvals & decisions](#approvals--decisions) (7)
-- [Company operations](#company-operations) (12)
-- [Dashboards & views](#dashboards--views) (12)
+- [Company operations](#company-operations) (15)
+- [Dashboards & views](#dashboards--views) (13)
 - [Issue sync](#issue-sync) (9)
 - [Memory & knowledge](#memory--knowledge) (6)
-- [Messaging](#messaging) (12)
+- [Messaging](#messaging) (14)
 - [Plugin development](#plugin-development) (3)
-- [Sandboxes](#sandboxes) (13)
+- [Sandboxes](#sandboxes) (14)
 - [Self-hosted tools](#self-hosted-tools) (5)
-- [Usage & cost](#usage--cost) (9)
+- [Usage & cost](#usage--cost) (10)
 - [Voice & display](#voice--display) (7)
 - [More plugins](#more-plugins) (2)
-- [Not listed yet](#not-listed-yet) (22)
+- [Not listed yet](#not-listed-yet) (24)
 
 ## Install a plugin
 
@@ -58,6 +58,8 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 | [Graphify](https://github.com/croakingtoad/paperclip-graphify-plugin) | Shows a project’s code as a map, and lets agents ask it questions. | `@mosquitohawk/paperclipai-graphify-plugin` | [Docs reviewed](https://paperclip.businesspress.io/plugins/graphify) |
 | [Instantly](https://github.com/domgolonka/paperclip-plugin-instantly) | Let agents work your Instantly campaigns and turn lead replies into issues. | `@domgolonka/paperclip-plugin-instantly` | [Docs reviewed](https://paperclip.businesspress.io/plugins/instantly) |
 | [Kujo — Reviewable Agent Work](https://github.com/kujolang/paperclip) | Helps agents pick context and helps you review what they changed. | `@kujolang/paperclip` | [Docs reviewed](https://paperclip.businesspress.io/plugins/kujo) |
+| [Orca worker bridge](https://github.com/Alroze/paperclip-plugin-orca) | Agents start Orca coding workers and get woken up when one finishes. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/orca-bridge) |
+| [Paperclip Browser](https://github.com/deadfish-labs/paperclip-plugin-browser) | A real Chromium on your Paperclip server that you and your agents both use. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/paperclip-browser) |
 | [Sanity](https://github.com/domgolonka/paperclip-plugin-sanity) | Let agents query, draft and publish content in Sanity. | `@domgolonka/paperclip-plugin-sanity` | [Docs reviewed](https://paperclip.businesspress.io/plugins/sanity) |
 | [TwexAPI for X](https://github.com/twexapi-dev/paperclip-plugin-x-api-scraper) | Lets agents search X posts, profiles and trends. | `@twexapi-dev/paperclip-plugin-x-api-scraper` | [Docs reviewed](https://paperclip.businesspress.io/plugins/twexapi) |
 | [Visibly AI](https://github.com/AntonioBlago/paperclip-plugin-visibly-ai) | Give agents live SEO data: Search Console, keywords, SERPs, backlinks and PageSpeed. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/visibly-ai) |
@@ -93,11 +95,14 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 | [Bulk Model Switcher](https://github.com/herrhelms/bulk-model-switcher) | Change the model or effort of many agents at once. | `@herrhelms/bulk-model-switcher` | [Docs reviewed](https://paperclip.businesspress.io/plugins/bulk-model-switcher) |
 | [Company Wizard](https://github.com/Yesterday-AI/paperclip-plugin-company-wizard) | Build companies from modular templates, roles, workflows and tasks. | `@yesterday-ai/paperclip-plugin-company-wizard` | [Docs reviewed](https://paperclip.businesspress.io/plugins/company-wizard) |
 | [Company Wizard (starlein fork)](https://github.com/starlein/paperclip-plugin-company-wizard) | A maintained fork of Company Wizard: build an agent company from templates. | `@starlein/paperclip-plugin-company-wizard` | [Docs reviewed](https://paperclip.businesspress.io/plugins/company-wizard-community) |
+| [Goal Issues](https://github.com/robertdevore/paperclip-goal-issues) | See and link the tasks behind each goal. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/goal-issues) |
 | [Investigations](https://github.com/Matt-Mc/Paperclip-Investigations) | Keeps one agent in charge while others gather evidence. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/investigations) |
 | [Jev Issue Triage](https://github.com/zczy318-products/paperclip-plugin-jev) | Suggests who should take a new task and how urgent it is. | `paperclip-plugin-jev` | [Docs reviewed](https://paperclip.businesspress.io/plugins/jev-triage) |
+| [Organization File Manager](https://github.com/stephpaso/paperclip-org-file-manager) | Browse and edit a company’s workspaces, agent instructions and artifacts on one page. | `paperclip-plugin-organization-file-manager` | [Docs reviewed](https://paperclip.businesspress.io/plugins/org-file-manager) |
 | [Personal Task Board](https://github.com/srahmel/paperclip-personal-todo) | A private to-do board inside Paperclip, fed by an agent from Outlook, Teams and Fyxer. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/personal-task-board) |
 | [Routines Calendar](https://github.com/calonmerc/paperclip-routines-calendar) | See when your routines are scheduled to run, by month, week or day. | `paperclip-routines-calendar` | [Tested](https://paperclip.businesspress.io/plugins/routines-calendar) |
 | [Scheduled Tasks](https://github.com/TrasteCC/paperclip-plugin-task-scheduler) | Write a task now and have its agent start it on the date you pick. | `paperclip-plugin-task-scheduler` | [Tested](https://paperclip.businesspress.io/plugins/scheduled-tasks) |
+| [Starred Issues](https://github.com/robertdevore/paperclip-starred-issues) | Star tasks for yourself and open them from one list. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/starred-issues) |
 | [Task Outcomes](https://github.com/srahmel/paperclip-task-outcomes) | Checks what a finished task delivered and what’s blocking the rest. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/task-outcomes) |
 | [Vigilante](https://github.com/jstm-co/paperclip-plugin-vigilante) | Find the one issue a chain of blocked work is stuck behind. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/vigilante) |
 | [Workflow Studio](https://github.com/Vladick-Pick/paperclip-plugin-workflow-studio) | Design visual workflows and publish them as company skills. | `@vlbog/paperclip-plugin-workflow-studio` | [Docs reviewed](https://paperclip.businesspress.io/plugins/workflow-studio) |
@@ -117,6 +122,7 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 | [Oficina global](https://github.com/jstm-co/oficina-global) | See agents from every company in a pixel-art office and answer them there. | `paperclip-plugin-oficina-global` | [Tested](https://paperclip.businesspress.io/plugins/oficina-global) |
 | [Org Flow](https://github.com/franciuto/paperclip-org-flow) | A live org chart showing who’s working on what, with animated handoffs. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/org-flow) |
 | [Overlord](https://github.com/axlroden/paperclip-overlord) | Watch your agents work in a pixel-art god game and command them from it. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/overlord) |
+| [Project overview](https://github.com/Alroze/paperclip-plugin-portfolio) | A plain-language status page for each project, and one rollup of them all. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/project-overview) |
 | [Task Graph](https://github.com/Yuri-Gabriel/paperclip-task-graph) | See your projects, tasks, subtasks and blockers as an Obsidian-style graph. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/task-graph) |
 
 ## Issue sync
@@ -154,6 +160,8 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 | [Google Chat](https://github.com/measured-assets/paperclip-plugin-google-chat) | Send Paperclip notifications and briefings to Google Chat spaces. | `paperclip-plugin-google-chat` | [Docs reviewed](https://paperclip.businesspress.io/plugins/google-chat) |
 | [LINE Bridge](https://github.com/Bandruption-Platform/paperclip-plugin-line) | Connects LINE chats to Paperclip tasks and agents. | `paperclip-plugin-line` | [Docs reviewed](https://paperclip.businesspress.io/plugins/line) |
 | [Matrix Chat Bridge](https://github.com/namhtpyn/paperclip-plugin-matrix-chat) | Chat with your Paperclip agents in Matrix rooms and DMs. | `paperclip-plugin-matrix-chat` | [Docs reviewed](https://paperclip.businesspress.io/plugins/matrix-chat) |
+| [Mattermost agent](https://github.com/valuaid/paperclip-plugin-mattermost-agent) | Talk to your Paperclip agents from Mattermost with mentions and direct messages. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/mattermost-agent) |
+| [Phone notifications](https://github.com/guilherme439/paperclip-plugin-notify) | Push alerts on your phone through ntfy when an agent needs you. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/phone-notify) |
 | [Postyard](https://github.com/postyard-mail/paperclip-plugin) | Lets agents read your mailboxes and write reply drafts you send yourself. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/postyard) |
 | [Slack (Socket Mode)](https://github.com/0xCVH/paperclip-plugin-slack-socket) | Chat with agents and handle Paperclip updates in Slack over Socket Mode. | `paperclip-plugin-slack-socket` | [Docs reviewed](https://paperclip.businesspress.io/plugins/slack-socket) |
 | [Slack Chat OS](https://github.com/mvanhorn/paperclip-plugin-slack) | Get notifications, handle approvals, run commands and talk to agents in Slack. | `paperclip-plugin-slack` | [Docs reviewed](https://paperclip.businesspress.io/plugins/slack) |
@@ -186,6 +194,7 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 | [Novita Sandbox](https://github.com/paperclipai/paperclip) | Paperclip’s own plugin for running agents in Novita sandboxes. | `@paperclipai/plugin-novita-sandbox` | [Docs reviewed](https://paperclip.businesspress.io/plugins/sandbox-novita) |
 | [OpenClaw Kubernetes](https://github.com/arretadobit/paperclip-openclaw-kubernetes) | Runs each OpenClaw agent in its own Kubernetes pod, managed from Paperclip. | `@arretadobit/paperclip-openclaw-kubernetes` | [Docs reviewed](https://paperclip.businesspress.io/plugins/openclaw-kubernetes) |
 | [OpenShell Sandbox Provider](https://github.com/everlastingcrown/paperclip-openshell-sandbox) | Run Paperclip sandbox environments on NVIDIA OpenShell. | `@everlastingcrown/paperclip-openshell-sandbox` | [Docs reviewed](https://paperclip.businesspress.io/plugins/openshell-sandbox) |
+| [Podman Sandbox](https://github.com/reytech-foundry/paperclip-podman-adapter) | Runs each agent run in its own rootless Podman container on your server. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/podman-sandbox) |
 
 ## Self-hosted tools
 
@@ -210,6 +219,7 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 | [Smart Router](https://github.com/qadanm/paperclip-router) | Pick the pool account and model for each new task, and see why it was chosen. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/smart-router) |
 | [Smart Router (srahmel)](https://github.com/srahmel/paperclip-smart-router) | Moves agents to another model or CLI when a subscription runs out. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/smart-router-srahmel) |
 | [Token Lens](https://github.com/Nevysha/paperclip-plugins) | Price subscription Claude usage at API rates, per agent, task, tool and merged line. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/token-lens) |
+| [Usage Pricing](https://github.com/Alroze/paperclip-plugin-usage-pricing) | Puts a price on agent usage that Paperclip shows as $0. | From source | [Docs reviewed](https://paperclip.businesspress.io/plugins/usage-pricing) |
 
 ## Voice & display
 
@@ -232,13 +242,12 @@ Plugins marked “From source” aren’t on npm. Follow the steps in their READ
 
 ## Not listed yet
 
-We’ve seen these but haven’t added them. The reason is next to each one, as of 2026-12-21. Fixed it? [Open an issue](https://github.com/eimkasp/awesome-paperclip-plugins/issues/new/choose) and we’ll look again.
+We’ve seen these but haven’t added them. The reason is next to each one, as of 2026-12-29. Fixed it? [Open an issue](https://github.com/eimkasp/awesome-paperclip-plugins/issues/new/choose) and we’ll look again.
 
 - [Model Capacity](https://github.com/coma-toast/paperclip-model-capacity): a queue for local models. Its README says it’s still being designed.
 - [bf16.ai](https://github.com/BF16-AI/bf16-paperclip-plugin): made by an AI model seller to show your balance with them. It isn’t on npm.
 - [Compass](https://github.com/Tr1ckyMag1ca1/paperclip-plugin-compass): the version on npm is newer than the public code, so we couldn’t read what you’d install.
 - [Microsoft 365 connectors](https://github.com/ellwoodevidence/paperclip-plugin-microsoft-365): new on 20 December, but made for one company and without a licence.
-- [Mattermost agent](https://github.com/valuaid/paperclip-plugin-mattermost-agent): published on the day we wrote this, with its npm package still on the way.
 - [Telegram Command Center](https://github.com/yuanweize/paperclip-telegram-command-center): a beta that its author hasn’t finished testing on a live Paperclip.
 - [Paperclip Questions](https://github.com/BranchBrace/paperclip-questions): you need a GitHub token to download the package, and the screens are in French.
 - [Agent Chat Voice](https://github.com/devmwall/paperclip-agent-chat-voice): it changes Paperclip’s own interface files, and it only supports Linux with Tailscale.
@@ -247,6 +256,9 @@ We’ve seen these but haven’t added them. The reason is next to each one, as 
 - [Capability Hub](https://github.com/moulikjain87/paperclip-capability-hub): it installs skills and MCP servers from other places, so it needs a longer look.
 - [PII Proxy](https://github.com/whitestag-ai/paperclip-plugin-pii-proxy): it depends on a hook that Paperclip doesn’t have yet.
 - [Clipville](https://github.com/staux-dev/clipville): a town view that has to be built into your Paperclip Docker image.
+- [paperclip-cfbridge](https://github.com/satriachandrayw/paperclip-cfbridge): a fork of Paperclip’s own Cloudflare sandbox plugin, which we already list.
+- [Transition Guard](https://github.com/mpodreshetnikov/paperclip-transition-guard): workflow rules written for one project.
+- [Ordered Failover](https://github.com/Strapats/paperclip-plugin-ordered-failover): the package is marked private.
 - [Plugins without a licence](https://github.com/fabio13araujo/octopuscms-paperclip-plugin): OctopusCMS, Kittu and a few more have no licence file, so we can’t list them.
 - [cedricziel/paperclip-plugins](https://github.com/cedricziel/paperclip-plugins): several plugins in one repo, without a licence.
 - [Vercel Sandbox](https://github.com/kaylarose/paperclip-plugin-vercel-sandbox): no licence yet.
